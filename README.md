@@ -1,7 +1,7 @@
 <div align="center">
 
 # I'm interested in ... :heart_eyes:
-Unmanned Ground Vehicle, SLAM, Robot Vision, Visual SLAM, <br> Exploration, Active SLAM, Obstacle avoidance, Coverage Path Planning
+Unmanned Ground Vehicle, SLAM, Robot Vision, Visual SLAM, <br> Navigation, Exploration, Active SLAM, Obstacle avoidance, Coverage Path Planning <br> VLM, VLA
 <br>
 
 # Skills :sunglasses:
