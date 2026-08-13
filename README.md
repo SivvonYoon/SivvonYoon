@@ -7,6 +7,7 @@ Unmanned Ground Vehicle, SLAM, Robot Vision, Visual SLAM, <br> Navigation, Explo
 # Skills :sunglasses:
 
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
 <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white"> 
 <img src="https://img.shields.io/badge/MATLAB-C10018?style=for-the-badge&logo=mathworks&logoColor=white">
